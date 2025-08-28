@@ -1,0 +1,9 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Node / herramientas (por si agregas más adelante)
+node_modules/
+dist/
+coverage/
+.cache/
